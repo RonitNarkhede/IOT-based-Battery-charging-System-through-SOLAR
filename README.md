@@ -6,7 +6,6 @@ A mini project on controlling the charging of an EV battery using solar power. T
  
 > **Safety:** Use only a 0–15 V DC supply limited to 1 A, with a resistive dummy load. Do **not** connect an EV battery, charger or solar panel. This board is not a charger or a protection system.
  
-![PCB](docs/Solar-S3-PCB.png)
  
 ## Problem Statement
  
