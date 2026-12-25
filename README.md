@@ -4,9 +4,6 @@
  
 A mini project on controlling the charging of an EV battery using solar power. This is **Rev B**, a small bench prototype that measures voltage and current and switches a relay.
  
-> **Safety:** Use only a 0–15 V DC supply limited to 1 A, with a resistive dummy load. Do **not** connect an EV battery, charger or solar panel. This board is not a charger or a protection system.
- 
- 
 ## Problem Statement
  
 While charging a battery from solar power, the voltage and current must be monitored. Charging should stop when it is complete or when a safe limit is crossed. This project designs this monitor-and-disconnect stage for a safe bench setup.
